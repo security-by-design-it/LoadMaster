@@ -21,32 +21,7 @@ Dit document beschrijft de stappen die een klant moet doorlopen om een bestaande
 
 ---
 
-## Stap 1 – Neem contact op met Kemp Sales
-
-Subscriptie-upgrades verlopen via het Kemp verkoopteam.
-
-- **E-mail:** sales@kemptechnologies.com
-- **Telefoon:** +1-844-697-8010
-- **Webformulier:** https://kemptechnologies.com/contact
-
-Vermeld in uw bericht:
-- Bedrijfsnaam en contactgegevens
-- Serienummer van uw LoadMaster(s)
-- Huidig niveau: Standard → gewenst: Enterprise
-
-> 💡 Serienummer terugvinden via:
-> `System Configuration > System Administration > System Information`
-
----
-
-## Stap 2 – Kemp verwerkt de nieuwe licentie
-
-Na aankoop verwerkt Kemp de Enterprise-licentie in uw account.
-U past deze vervolgens zelf toe via de webinterface.
-
----
-
-## Stap 3 – Licentie bijwerken op de LoadMaster
+## Stap 1 – Licentie bijwerken op de LoadMaster
 
 ### Methode A – Online
 
@@ -67,7 +42,7 @@ U past deze vervolgens zelf toe via de webinterface.
 
 ---
 
-## Stap 4 – Verificatie
+## Stap 2 – Verificatie
 
 1. Ga naar: `System Configuration > System Administration > System Information`
 2. Controleer of het niveau nu **Enterprise** toont
